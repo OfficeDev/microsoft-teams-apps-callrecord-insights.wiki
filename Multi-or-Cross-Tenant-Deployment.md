@@ -90,7 +90,7 @@ Write-Host "Go To https://portal.azure.com/#view/Microsoft_AAD_IAM/ManagedAppMen
 
 # Update Call Record Insights Configuration
 
-## Ensure all monitored domains are present in the [Monitored Tenant List](configuration-settings.md#graphsubscription__tenants).
+## Ensure all monitored domains are present in the [[Monitored Tenant List|Configuration Settings#graphsubscription__tenants]].
 
 If a domain is not listed in this configuration, it **will not be monitored** even if consent has been granted
 
@@ -98,4 +98,4 @@ If the local tenant is also monitored, be sure to include it in the configuratio
 
 ## Enable Call Record Insights to use the [App Registration](#create-microsoft-entra-id-app-registration-in-deployed-tenant)
 
-This is done in the [Graph App Configuration](configuration-settings.md#azuread], refer there for more information and example(s)
+This is done in the [[Graph App Configuration|Configuration Settings#azuread]], refer there for more information and example(s)
