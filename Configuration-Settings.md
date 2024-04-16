@@ -32,14 +32,14 @@ See [Receive change notifications through Azure Event Hubs](https://learn.micros
 # `GraphSubscription__Tenants`
 This is a list of tenants the application is configured to monitor. It can be either a tenantId GUID or configured tenant domain. 
 
-By default, this is set to [TenantDomain](deployment.md#tenantdomain-string-required)
+By default, this is set to [[TenantDomain|Deployment#tenantdomain-string-required]]
 
-If [Multi/Cross Tenant](multi-tenant-deployment.md) deployment is desired, this will be all the monitored tenants, separated by a semi-colon (`;`)
+If [[Multi/Cross Tenant|Multi or Cross Tenant Deployment]] deployment is desired, this will be all the monitored tenants, separated by a semi-colon (`;`)
 
 # `AzureAd`
 This section will not be present unless configured manually.
 This section is for configuring the app service principal to be used when calling Graph API.
-This is only required for [Multi/Cross Tenant](multi-tenant-deployment.md) deployments, otherwise the managed identity of the function app will be used for all Graph API calls.
+This is only required for [[Multi/Cross Tenant|Multi or Cross Tenant Deployment]] deployments, otherwise the managed identity of the function app will be used for all Graph API calls.
 
 This section should be a valid [MicrosoftIdentityOptions](https://learn.microsoft.com/en-us/dotnet/api/microsoft.identity.web.microsoftidentityoptions) configuration.
 
