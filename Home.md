@@ -17,3 +17,5 @@ Welcome to the microsoft-teams-apps-callrecord-insights wiki!
 1. [[Multi or Cross Tenant Deployment]]
 
 1. [[Troubleshooting]]
+
+1. [[Deploy Example Dashboard]]
