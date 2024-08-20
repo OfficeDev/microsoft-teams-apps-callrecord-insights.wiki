@@ -36,6 +36,13 @@ By default, this is set to [[TenantDomain|Deployment#tenantdomain-string-require
 
 If [[Multi/Cross Tenant|Multi or Cross Tenant Deployment]] deployment is desired, this will be all the monitored tenants, separated by a semi-colon (`;`)
 
+# `GraphSubscription__Endpoint`
+This is the Graph endpoint for the function to use.
+
+By default, this is not configured.
+
+This is set by [deployFunction.bicep](../deploy/bicep/deployFunction.bicep) if the deployment environment requires it.
+
 # `AzureAd`
 This section will not be present unless configured manually.
 This section is for configuring the app service principal to be used when calling Graph API.
@@ -91,6 +98,27 @@ This is set by [deployFunction.bicep](../deploy/bicep/deployFunction.bicep) to `
 This is the name of the storage account used for the function app.
 
 This is used for the identity-based connection from the function app.
+
+This is set by [deployFunction.bicep](../deploy/bicep/deployFunction.bicep) and should not be changed.
+
+# `AzureWebJobsStorage__blobServiceUri`
+This is the full blob service Uri of the storage account used for the function app.
+
+This is used for the identity-based connection from the function app for alternate environments.
+
+This is set by [deployFunction.bicep](../deploy/bicep/deployFunction.bicep) and should not be changed.
+
+# `AzureWebJobsStorage__queueServiceUri`
+This is the full queue service Uri of the storage account used for the function app.
+
+This is used for the identity-based connection from the function app for alternate environments.
+
+This is set by [deployFunction.bicep](../deploy/bicep/deployFunction.bicep) and should not be changed.
+
+# `AzureWebJobsStorage__tableServiceUri`
+This is the full table service Uri of the storage account used for the function app.
+
+This is used for the identity-based connection from the function app for alternate environments.
 
 This is set by [deployFunction.bicep](../deploy/bicep/deployFunction.bicep) and should not be changed.
 

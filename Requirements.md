@@ -20,7 +20,9 @@ They will be created automatically as part of the deployment, either via [PowerS
 - 1 Azure Function app
 - 1 Azure Storage Account
 - 1 Azure Cosmos DB NoSQL Account
-- 2 Azure Key vault minimum
+- 2 Azure Key Vault for Production deployments
+- OR
+- 1 Azure Key Vault for dev deployments or deployments using RBAC for Event Hubs
 - 1 Azure Event Hub
 - 1 Azure Data Explorer Database
 - 1 App Service Plan
@@ -44,7 +46,9 @@ They will be created automatically as part of the deployment, either via [PowerS
 |  | Key Vault Secrets Oﬃcer | Key Vault | [deployFunction.bicep](../blob/main/deploy/bicep/deployFunction.bicep) | Function Secrets | [<u>ref</u>](https://learn.microsoft.com/en-us/azure/azure-functions/functions-reference?tabs=eventhubs&pivots=programming-language-csharp&connecting-to-host-storage-with-an-identity) |
 |  | Cosmos DB Data Contributor | Cosmos DB Database | [deployFunction.bicep](../blob/main/deploy/bicep/deployFunction.bicep) | Read/Upsert Processed Data | [<u>ref</u>](https://learn.microsoft.com/en-us/azure/cosmos-db/how-to-setup-rbac#built-in-role-definitions) |
 |  | CallRecords.Read.All | Microsoft Graph (Tenant) | [deploy.ps1](../blob/main/deploy/deploy.ps1) | Conﬁgure Subscription Retrieve Call Records | [<u>ref</u>](https://learn.microsoft.com/en-us/graph/permissions-reference#callrecordsreadall) |
-| Microsoft Graph Change Tracking Service Principal | Key Vault Secrets User | Graph Event Hub Connection String Secret | [deployFunction.bicep](../blob/main/deploy/bicep/deployFunction.bicep) | Read Event Hub connection string for event publishing | [<u>ref</u>](https://learn.microsoft.com/en-us/graph/change-notifications-delivery-event-hubs#receiving-notifications) |
+| Microsoft Graph Change Tracking Service Principal | Key Vault Secrets User | Graph Event Hub Connection String Secret | [deployFunction.bicep](../blob/main/deploy/bicep/deployFunction.bicep) | Read Event Hub connection string for event publishing | [<u>ref</u>](https://learn.microsoft.com/en-us/graph/change-notifications-delivery-event-hubs?tabs=change-notifications-eventhubs-azure-cli%2Cchange-notifications-eventhubs-keyvault%2Chttp#receive-notifications) |
+|  | OR |  |  |  |  |
+|  | Event Hubs Data Sender | Event Hub | [deployFunction.bicep](../blob/main/deploy/bicep/deployFunction.bicep) | Send events to Event Hub when using RBAC | [<u>ref</u>](https://learn.microsoft.com/en-us/graph/change-notifications-delivery-event-hubs?tabs=change-notifications-eventhubs-azure-portal-rbac%2Cchange-notifications-eventhubs-keyvault%2Chttp) |
 
 ## Deployment Permissions
 

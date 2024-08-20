@@ -52,7 +52,9 @@ This is the Azure region location where the application (and all associated reso
 
 [Choose the Right Azure Region for You \| Microsoft Azure](https://azure.microsoft.com/en-us/explore/global-infrastructure/geographies/#overview)
 
-*Example*: `centralus`
+Be sure to select a valid region for your Azure Cloud Environment.
+
+*Example*: `centralus` or `usgovarizona`
 
 **Default**: `westus`
 
@@ -107,10 +109,7 @@ The table name inside of the Kusto database
 The name of the view that de-duplicates records in case of duplication due to updated call record ingestion.
 
 ## `[-UseEventHubManagedIdentity]` \<switch\>
-Reserved for future use, currently breaks all functionality.
-
-> [!CAUTION]
-> Do not use this parameter
+Include this switch to use Role-Based Access Control instead of Key Vault + SAS for the Microsoft Graph Change Tracking connection to Event Hub. See [here](https://learn.microsoft.com/en-us/graph/change-notifications-delivery-event-hubs?tabs=change-notifications-eventhubs-azure-portal-rbac%2Cchange-notifications-eventhubs-keyvault%2Chttp#set-up-the-azure-event-hubs-authentication) for more information.
 
 # Execute deploy.ps1
 Using the parameters defined [above](#define-deployment-parameters)
