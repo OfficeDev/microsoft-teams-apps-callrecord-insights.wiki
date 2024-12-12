@@ -19,3 +19,7 @@ Welcome to the microsoft-teams-apps-callrecord-insights wiki!
 1. [[Troubleshooting]]
 
 1. [[Deploy Example Dashboard]]
+
+1. [[Update Call Record Insights]]
+
+1. [[Upgrade Kusto Schema]]
